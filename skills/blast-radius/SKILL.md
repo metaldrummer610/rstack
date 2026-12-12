@@ -1,7 +1,6 @@
 ---
 name: blast-radius
-description: "Find what a change could break somewhere else before it ships, beyond the diff, and prove the one fact it's safe because of by running real code instead of writing it up. Use for 'blast radius of X', 'what could this break', or reviewing a small diff you don't trust."
-disable-model-invocation: true
+description: "Use before committing or merging a change that touches shared code, a data shape, a DB column, a wire format or config other code reads, and when the user asks \"what could this break\" or \"blast radius of X\". Finds breakage beyond the diff and proves the one fact the change is safe because of by running real code."
 ---
 
 # Blast radius

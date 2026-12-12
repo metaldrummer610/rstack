@@ -2,7 +2,7 @@
 
 Personal Claude Code skills: understand a change before making it, and prove it after.
 
-Every skill sets `disable-model-invocation: true`. None of them costs context until you type its slash command, and Claude never pulls one in on its own.
+`how`, `why`, `blast-radius` and `benchmark-checklist` trigger on their own when a request matches their description, and each costs one description line of context. The rest set `disable-model-invocation: true`: they cost no context and run only when you type their slash command, because they are expensive (`arena`), would collide with other planning skills (`architect`), or are deliberate one-offs.
 
 ## Install
 
