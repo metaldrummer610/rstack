@@ -1,0 +1,16 @@
+{
+  "name": "rstack",
+  "owner": {
+    "name": "Robbie Diaz"
+  },
+  "metadata": {
+    "description": "Robbie Diaz's personal Claude Code plugins."
+  },
+  "plugins": [
+    {
+      "name": "rstack",
+      "source": "./",
+      "description": "Personal Claude Code skills: understand a change before making it, prove it after."
+    }
+  ]
+}

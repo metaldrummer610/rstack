@@ -1,0 +1,9 @@
+{
+  "name": "rstack",
+  "version": "0.1.0",
+  "description": "Personal Claude Code skills: understand a change before making it, prove it after.",
+  "author": { "name": "Robbie Diaz" },
+  "homepage": "https://github.com/metaldrummer610/rstack",
+  "repository": "https://github.com/metaldrummer610/rstack",
+  "license": "MIT"
+}
